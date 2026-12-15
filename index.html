@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>301 Seattle St Apt 14 · Lakeview, New Orleans · $130,000</title>
+  <meta name="description" content="2 bed, 1 bath condo in Lakeview, New Orleans. 672 sq ft with a private balcony, reserved parking, and a gated community. MLS 200JQT." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lakeview condo with balcony · 301 Seattle St Apt 14 · $130,000" />
+  <meta property="og:description" content="2 beds, 1 bath, 672 sq ft in Lakeview, New Orleans. Reserved parking and a gated community. Book a private showing." />
+  <meta property="og:image" content="https://images.agentloft.com/mls-images/triangle/roam/301-seattle-st-apt-14-new-orleans-la-70124-2077907b/20261102020854533543000000-o.jpg?width=800&s=550e8400-e29b-41d4-a716-446655440000&wv=v2" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #1f2a24;
+      --muted: #5f6b64;
+      --paper: #fbf9f4;
+      --card: #ffffff;
+      --line: #e6e1d6;
+      --forest: #2f4a3a;
+      --forest-dark: #223628;
+      --brass: #b08a4e;
+      --danger: #a12d2d;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 16px/1.6 Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    }
+    h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; line-height: 1.15; margin: 0; }
+    a { color: var(--forest); }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    section { padding: 72px 0; }
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: .18em; font-size: .75rem;
+      color: var(--brass); font-weight: 600; margin-bottom: .6rem;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: flex-end;
+      color: #fff;
+      background: #2b2b2b url('https://images.agentloft.com/mls-images/triangle/roam/301-seattle-st-apt-14-new-orleans-la-70124-2077907b/20261102020854533543000000-o.jpg?width=800&s=550e8400-e29b-41d4-a716-446655440000&wv=v2') center / cover no-repeat;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(10,20,14,.25) 0%, rgba(10,20,14,.35) 40%, rgba(10,20,14,.85) 100%);
+    }
+    .hero-inner { position: relative; padding: 0 0 56px; width: 100%; }
+    .status {
+      display: inline-block; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.35);
+      backdrop-filter: blur(4px); padding: .35rem .8rem; border-radius: 999px; font-size: .8rem; letter-spacing: .04em;
+    }
+    .hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); margin: 1rem 0 .4rem; max-width: 16ch; }
+    .hero .address { font-size: 1.1rem; opacity: .92; margin: 0 0 1.6rem; }
+    .price-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1.5rem 2.5rem; }
+    .price { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.2rem, 4.5vw, 3.2rem); font-weight: 700; }
+    .price small { display: block; font: 500 .8rem Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; opacity: .8; }
+    .specs { display: flex; flex-wrap: wrap; gap: .6rem; }
+    .spec {
+      background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.3); backdrop-filter: blur(6px);
+      border-radius: 12px; padding: .7rem 1rem; min-width: 110px;
+    }
+    .spec strong { display: block; font: 700 1.6rem 'Cormorant Garamond', Georgia, serif; line-height: 1; }
+    .spec span { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; opacity: .85; }
+    .cta-btn {
+      display: inline-block; background: var(--brass); color: #fff; text-decoration: none; font-weight: 600;
+      padding: .95rem 1.5rem; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    .cta-btn:hover { background: #9c773d; }
+
+    /* About */
+    .about { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: start; }
+    .about h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 1rem; }
+    .about p { color: var(--muted); margin: 0 0 1rem; }
+    .facts { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+    .facts dl { display: grid; grid-template-columns: auto 1fr; gap: 12px 20px; margin: 0; }
+    .facts dt { color: var(--muted); font-size: .9rem; }
+    .facts dd { margin: 0; font-weight: 500; text-align: right; }
+
+    /* Features */
+    .features { background: var(--forest); color: #f2efe6; }
+    .features h2 { font-size: clamp(2rem, 4vw, 2.8rem); }
+    .features .eyebrow { color: #d9b77a; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 24px; }
+    .tab {
+      font: 500 .95rem Inter, sans-serif; color: #f2efe6; background: transparent;
+      border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: .55rem 1.1rem; cursor: pointer;
+    }
+    .tab[aria-selected='true'] { background: #f2efe6; color: var(--forest-dark); border-color: #f2efe6; }
+    .tab:focus-visible, .feature:focus-visible { outline: 3px solid #d9b77a; outline-offset: 2px; }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+    .feature {
+      text-align: left; font: inherit; color: inherit; cursor: pointer;
+      background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
+      border-radius: var(--radius); padding: 20px; transition: background .2s, transform .2s;
+    }
+    .feature:hover { background: rgba(255,255,255,.12); transform: translateY(-2px); }
+    .feature[aria-expanded='true'] { background: rgba(255,255,255,.16); }
+    .icon {
+      width: 44px; height: 44px; border-radius: 12px; background: rgba(217,183,122,.18);
+      display: grid; place-items: center; margin-bottom: 12px; color: #d9b77a;
+    }
+    .icon svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .feature h3 { font: 600 1.3rem 'Cormorant Garamond', Georgia, serif; margin-bottom: 4px; }
+    .feature p { margin: 0; font-size: .92rem; color: rgba(242,239,230,.78); }
+    .feature .more { display: none; margin-top: 10px; font-size: .92rem; color: rgba(242,239,230,.92); }
+    .feature[aria-expanded='true'] .more { display: block; }
+    .feature .hint { font-size: .78rem; color: #d9b77a; margin-top: 8px; }
+
+    /* Neighborhood */
+    .hood-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px; }
+    .hood-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+    .hood-card h3 { font-size: 1.4rem; margin-bottom: 6px; }
+    .hood-card p { margin: 0; color: var(--muted); font-size: .95rem; }
+
+    /* Lead form */
+    .showing { background: linear-gradient(180deg, var(--paper), #efe9dc); }
+    .showing-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: start; }
+    .showing h2 { font-size: clamp(2.2rem, 4.5vw, 3.2rem); margin-bottom: .8rem; }
+    .showing .lede { color: var(--muted); }
+    .agent { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+    .agent strong { color: var(--ink); }
+    form.lead {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 32px; box-shadow: 0 20px 50px rgba(31,42,36,.08);
+    }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .field label { font-size: .9rem; font-weight: 600; }
+    .field input, .field select, .field textarea {
+      font: inherit; color: var(--ink); background: #fff; border: 1px solid #cfc8b8;
+      border-radius: 10px; padding: .75rem .9rem; min-height: 46px; width: 100%;
+    }
+    .field textarea { min-height: 88px; resize: vertical; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid rgba(47,74,58,.25); border-color: var(--forest); }
+    .field.invalid input, .field.invalid select { border-color: var(--danger); }
+    .err { color: var(--danger); font-size: .85rem; min-height: 1em; }
+    .submit {
+      width: 100%; font: 600 1.05rem Inter, sans-serif; color: #fff; background: var(--forest);
+      border: 0; border-radius: 10px; padding: 1rem; cursor: pointer; margin-top: 4px;
+    }
+    .submit:hover { background: var(--forest-dark); }
+    .submit:disabled { opacity: .6; cursor: wait; }
+    .fine { font-size: .8rem; color: var(--muted); margin: 14px 0 0; }
+    .thanks { display: none; text-align: center; padding: 24px 8px; }
+    .thanks h3 { font-size: 2rem; margin-bottom: .5rem; }
+    .thanks p { color: var(--muted); }
+    form.lead.sent .fields { display: none; }
+    form.lead.sent .thanks { display: block; }
+
+    footer { padding: 36px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+    footer p { margin: 0 0 8px; }
+
+    @media (max-width: 860px) {
+      section { padding: 56px 0; }
+      .about, .showing-grid { grid-template-columns: 1fr; gap: 28px; }
+      .hood-grid { grid-template-columns: 1fr; }
+      .hero { min-height: 88vh; }
+    }
+    @media (max-width: 520px) {
+      .row2 { grid-template-columns: 1fr; }
+      form.lead { padding: 22px; }
+      .spec { min-width: 0; flex: 1 1 calc(50% - .6rem); }
+      .cta-btn { width: 100%; text-align: center; }
+      .facts dl { grid-template-columns: 1fr; }
+      .facts dd { text-align: left; margin-bottom: 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  </style>
+</head>
+<body>
+
+  <header class="hero" id="top">
+    <div class="wrap hero-inner">
+      <span class="status">Active · Lakeview condo</span>
+      <h1>Lakeview condo with a private balcony</h1>
+      <p class="address">301 Seattle St Apt 14 · New Orleans, LA 70124</p>
+
+      <div class="price-row">
+        <div class="price"><small>List price</small>$130,000</div>
+        <div class="specs" aria-label="Key specifications">
+          <div class="spec"><strong>2</strong><span>Bedrooms</span></div>
+          <div class="spec"><strong>1</strong><span>Bath</span></div>
+          <div class="spec"><strong>672</strong><span>Sq ft</span></div>
+          <div class="spec"><strong>1971</strong><span>Built</span></div>
+        </div>
+        <a class="cta-btn" href="#showing">Schedule a Showing</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <p class="eyebrow">About this home</p>
+        <h2>Classic solid construction in a premier neighborhood</h2>
+        <p>This 2-bedroom, 1-bathroom condo in the heart of Lakeview combines solid brick construction with an efficient layout. It's clean, functional, and ready for your personal touch.</p>
+        <p>Step out onto the exterior balcony for morning coffee or an evening breeze, or enjoy the sounds of the courtyard. One dedicated reserved parking space makes coming home easy.</p>
+        <p>Whether you're a first-time buyer building equity or an investor looking at a rental in one of New Orleans' most sought-after neighborhoods, this home offers strong value and location.</p>
+      </div>
+      <aside class="facts" aria-label="Property facts">
+        <dl>
+          <dt>Price</dt><dd>$130,000</dd>
+          <dt>Price per sq ft</dt><dd>$193</dd>
+          <dt>Bedrooms</dt><dd>2</dd>
+          <dt>Bathrooms</dt><dd>1 full</dd>
+          <dt>Living area</dt><dd>672 sq ft</dd>
+          <dt>Year built</dt><dd>1971</dd>
+          <dt>Property type</dt><dd>Condominium</dd>
+          <dt>Construction</dt><dd>Brick</dd>
+          <dt>Roof</dt><dd>Shingle</dd>
+          <dt>HOA fee</dt><dd>$365 / month</dd>
+          <dt>Neighborhood</dt><dd>Lakeview</dd>
+          <dt>MLS number</dt><dd>200JQT</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="wrap">
+      <p class="eyebrow">Features</p>
+      <h2>Everything you'll notice, and what it means for you</h2>
+      <p style="color:rgba(242,239,230,.8); max-width: 60ch; margin: 12px 0 0;">Choose a category, then select any feature to see more.</p>
+
+      <div class="tabs" role="tablist" aria-label="Feature categories">
+        <button class="tab" role="tab" aria-selected="true" aria-controls="feature-panel" data-cat="all">All</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="feature-panel" data-cat="interior">Interior</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="feature-panel" data-cat="outdoor">Outdoor</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="feature-panel" data-cat="building">Building &amp; HOA</button>
+      </div>
+
+      <div class="feature-grid" id="feature-panel" role="tabpanel"></div>
+    </div>
+  </section>
+
+  <section id="neighborhood">
+    <div class="wrap">
+      <p class="eyebrow">Neighborhood</p>
+      <h2>Lakeview, minutes from the city's best</h2>
+      <p class="lede" style="color:var(--muted); max-width:62ch; margin:12px 0 0;">A well-loved New Orleans neighborhood close to Harrison Avenue's shops and restaurants, City Park, and the Lakefront, with easy access to Downtown.</p>
+
+      <div class="hood-grid">
+        <div class="hood-card">
+          <h3>Dining and shopping</h3>
+          <p>Harrison Avenue's popular restaurants and shops are just minutes away.</p>
+        </div>
+        <div class="hood-card">
+          <h3>Parks and lakefront</h3>
+          <p>City Park and the Lakefront are close by for walks, runs, and weekend outings.</p>
+        </div>
+        <div class="hood-card">
+          <h3>Getting around</h3>
+          <p>Easy access to Downtown New Orleans. Driving directions: from Pontchartrain Blvd, turn right onto Fleur De Lis Dr, then left onto Seattle St.</p>
+        </div>
+        <div class="hood-card">
+          <h3>Schools</h3>
+          <p>Orleans Parish School District. Ask about specific schools when you book a showing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="showing" id="showing">
+    <div class="wrap showing-grid">
+      <div>
+        <p class="eyebrow">Schedule a showing</p>
+        <h2>See it in person</h2>
+        <p class="lede">Pick a time that works for you. We'll confirm your showing and answer any questions before you visit.</p>
+        <div class="agent">
+          <strong>Listing agent:</strong> Stacey Perez, Keller Williams Realty Services<br />
+          <a href="tel:+15042328978">504-232-8978</a> · <a href="mailto:staceyperez@kw.com">staceyperez@kw.com</a><br />
+          <a href="https://www.propertypanorama.com/instaview/roam/200JQT" target="_blank" rel="noopener">View the 3D tour</a>
+        </div>
+      </div>
+
+      <form class="lead" id="lead" novalidate>
+        <div class="fields">
+          <div class="row2">
+            <div class="field" id="f-name">
+              <label for="name">Full name *</label>
+              <input id="name" name="name" autocomplete="name" required />
+              <div class="err"></div>
+            </div>
+            <div class="field" id="f-phone">
+              <label for="phone">Phone *</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+              <div class="err"></div>
+            </div>
+          </div>
+          <div class="field" id="f-email">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <div class="err"></div>
+          </div>
+          <div class="row2">
+            <div class="field" id="f-date">
+              <label for="date">Preferred date *</label>
+              <input id="date" name="date" type="date" required />
+              <div class="err"></div>
+            </div>
+            <div class="field">
+              <label for="time">Preferred time</label>
+              <select id="time" name="time">
+                <option value="Morning (9am–12pm)">Morning (9am–12pm)</option>
+                <option value="Afternoon (12pm–4pm)" selected>Afternoon (12pm–4pm)</option>
+                <option value="Evening (4pm–6pm)">Evening (4pm–6pm)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Questions or notes (optional)</label>
+            <textarea id="message" name="message" placeholder="Anything you'd like to know before the showing?"></textarea>
+          </div>
+          <button class="submit" type="submit">Request my showing</button>
+          <p class="fine">By submitting, you agree to be contacted about this property. We never share your details.</p>
+        </div>
+
+        <div class="thanks" role="status" aria-live="polite">
+          <h3>Thank you!</h3>
+          <p>Your showing request for 301 Seattle St Apt 14 is in. We'll reach out shortly to confirm the time.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>ppgsells.com</strong></p>
+      <p>301 Seattle St Apt 14, New Orleans, LA 70124 · MLS 200JQT · Listing courtesy of Keller Williams Realty Services · Listing agent: Stacey Perez.</p>
+      <p>Keller Williams Realty Services · 1522 West Causeway Approach, Mandeville, LA 70471 · 985-727-7000 · Each office is independently owned and operated.</p>
+      <p>Equal Housing Opportunity. We support the principles of the Fair Housing Act.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Lead form settings.
+    // LEAD_ENDPOINT: form service URL. Leave blank and the form opens an email to the listing agent.
+    const LEAD_ENDPOINT = 'https://formspree.io/f/mljnnknk';
+    const AGENT_EMAIL = 'staceyperez@kw.com';
+    const PROPERTY = '301 Seattle St Apt 14, New Orleans, LA 70124 (MLS 200JQT)';
+
+    const ICONS = {
+      roof: '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>',
+      kitchen: '<path d="M4 4h16v16H4z"/><path d="M4 10h16"/><path d="M9 14h2"/>',
+      bed: '<path d="M3 18V7"/><path d="M3 14h18v4"/><path d="M21 14v-3a3 3 0 0 0-3-3h-6v6"/><circle cx="7" cy="11" r="1.6"/>',
+      bath: '<path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M6 12V6a2 2 0 0 1 4 0"/>',
+      air: '<path d="M12 3v18M4.5 7.5l15 9M4.5 16.5l15-9"/>',
+      floor: '<path d="M3 5h18v14H3z"/><path d="M3 9h18M3 13h18M3 17h18"/>',
+      crown: '<path d="M3 17l2-9 4 4 3-6 3 6 4-4 2 9z"/><path d="M3 20h18"/>',
+      balcony: '<path d="M3 10h18"/><path d="M5 10v10M9 10v10M13 10v10M17 10v10"/><path d="M3 20h18"/><path d="M5 10V6h14v4"/>',
+      tree: '<path d="M12 21v-6"/><circle cx="12" cy="9" r="6"/><path d="M8 9h8"/>',
+      car: '<path d="M4 16V11l2-5h12l2 5v5"/><path d="M3 16h18"/><circle cx="7.5" cy="16" r="1.5"/><circle cx="16.5" cy="16" r="1.5"/>',
+      gate: '<path d="M4 21V9l4-4 4 4v12"/><path d="M12 21V9l4-4 4 4v12"/><path d="M4 13h16"/>',
+      laundry: '<rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6h.01M11 6h.01"/>',
+      house: '<path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-5h4v5"/>',
+      shield: '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+      drop: '<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>'
+    };
+
+    const FEATURES = [
+      { cat: 'interior', icon: 'bed', title: 'Two bedrooms', line: 'Primary and second bedroom', more: 'Both bedrooms measure about 10 x 11 feet, a comfortable layout for a primary suite and a guest room or office.' },
+      { cat: 'interior', icon: 'bath', title: 'One full bath', line: 'Efficient, well-kept layout', more: 'A full bathroom with a clean, functional layout.' },
+      { cat: 'interior', icon: 'kitchen', title: 'Stainless appliances', line: 'Dishwasher, microwave, refrigerator, disposal', more: 'Stainless steel appliances include a refrigerator, dishwasher, microwave, and garbage disposal. The kitchen measures about 6.5 x 11 feet.' },
+      { cat: 'interior', icon: 'air', title: 'Central heat and air', line: 'Comfortable year-round', more: 'Central heating and central air conditioning throughout the home.' },
+      { cat: 'interior', icon: 'floor', title: 'Carpet and tile floors', line: 'Practical, easy to care for', more: 'Carpet in the bedrooms and ceramic tile in the main living areas.' },
+      { cat: 'interior', icon: 'crown', title: 'Living room · 11 x 12.5 ft', line: 'Good size for everyday living', more: 'A generously sized living room on the first level.' },
+      { cat: 'outdoor', icon: 'balcony', title: 'Private balcony', line: 'Morning coffee, evening breeze', more: 'An exterior balcony is ideal for enjoying the morning or the evening breeze.' },
+      { cat: 'outdoor', icon: 'tree', title: 'Shared courtyard', line: 'Sounds of the city, in a quiet setting', more: 'Enjoy the courtyard, a shared outdoor space around the building.' },
+      { cat: 'outdoor', icon: 'car', title: 'Reserved parking', line: 'One assigned carport space', more: 'One dedicated, assigned carport space plus off-street concrete parking, so coming home is easy.' },
+      { cat: 'building', icon: 'gate', title: 'Gated community', line: 'Added privacy and security', more: 'The community is gated, offering added privacy for residents.' },
+      { cat: 'building', icon: 'laundry', title: 'Shared coin laundry', line: 'On-site, no trip to the laundromat', more: 'Shared coin laundry is available on site.' },
+      { cat: 'building', icon: 'house', title: 'Brick construction', line: 'Classic, solid build from 1971', more: 'Solid brick construction with a traditional style and a shingle roof.' },
+      { cat: 'building', icon: 'drop', title: 'HOA covers the basics', line: '$365 per month', more: 'The HOA fee of $365 per month includes gas, water, trash, insurance, grounds maintenance, structure maintenance, and common area upkeep.' },
+      { cat: 'building', icon: 'shield', title: 'Utilities and internet', line: 'Public water and sewer, internet available', more: 'Public water and sewer, with internet service available at the property.' }
+    ];
+
+    const grid = document.getElementById('feature-panel');
+    let activeCat = 'all';
+
+    function render() {
+      const list = FEATURES.filter(f => activeCat === 'all' || f.cat === activeCat);
+      grid.innerHTML = list.map(f => `
+        <button class="feature" aria-expanded="false" data-i="${FEATURES.indexOf(f)}">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[f.icon]}</svg></div>
+          <h3>${f.title}</h3>
+          <p>${f.line}</p>
+          <div class="more">${f.more}</div>
+          <div class="hint">Tap to learn more</div>
+        </button>`).join('');
+    }
+
+    document.querySelectorAll('.tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.cat;
+        document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', String(t === btn)));
+        render();
+      });
+    });
+
+    grid.addEventListener('click', e => {
+      const card = e.target.closest('.feature');
+      if (!card) return;
+      const open = card.getAttribute('aria-expanded') === 'true';
+      card.setAttribute('aria-expanded', String(!open));
+      card.querySelector('.hint').textContent = open ? 'Tap to learn more' : 'Tap to close';
+    });
+
+    render();
+
+    const form = document.getElementById('lead');
+    const rules = {
+      name: v => (v.trim().length >= 2 ? '' : 'Please enter your full name.'),
+      phone: v => (/^[0-9+()\-.\s]{7,20}$/.test(v.trim()) ? '' : 'Enter a valid phone number.'),
+      email: v => (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Enter a valid email address.'),
+      date: v => (v ? '' : 'Choose a preferred date.')
+    };
+
+    async function sendLead(data) {
+      const payload = { property: PROPERTY, ...data };
+      if (LEAD_ENDPOINT) {
+        const res = await fetch(LEAD_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('Submit failed');
+        return 'sent';
+      }
+      const body = Object.entries(payload).map(([k, v]) => `${k}: ${v}`).join('\n');
+      const subject = encodeURIComponent('Showing request: 301 Seattle St Apt 14');
+      window.location.href = `mailto:${AGENT_EMAIL}?subject=${subject}&body=${encodeURIComponent(body)}`;
+      return 'email';
+    }
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      let ok = true;
+      for (const [id, check] of Object.entries(rules)) {
+        const input = document.getElementById(id);
+        const wrap = document.getElementById('f-' + id);
+        const msg = check(input.value);
+        wrap.classList.toggle('invalid', !!msg);
+        wrap.querySelector('.err').textContent = msg;
+        if (msg && ok) input.focus();
+        if (msg) ok = false;
+      }
+      if (!ok) return;
+
+      const btn = form.querySelector('.submit');
+      const data = Object.fromEntries(new FormData(form).entries());
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+      sendLead(data)
+        .then(mode => {
+          if (mode === 'email') {
+            form.querySelector('.thanks p').textContent =
+              'Your email app should open with your request. Press send there to finish.';
+          }
+          form.classList.add('sent');
+        })
+        .catch(() => {
+          btn.disabled = false;
+          btn.textContent = 'Request my showing';
+          alert('Sorry, the request did not go through. Please call 504-232-8978 or email staceyperez@kw.com.');
+        });
+    });
+  </script>
+</body>
+</html>
